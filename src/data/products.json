@@ -1,0 +1,218 @@
+[
+  {
+    "id": "eclair-vanilla",
+    "name": "Classic Vanilla Éclair",
+    "description": "Silky Madagascar vanilla bean cream with a delicate fondant glaze.",
+    "price": 7,
+    "category": "eclair",
+    "image": "/img/eclair-vanilla.jpg"
+  },
+  {
+    "id": "eclair-chocolate",
+    "name": "Royal Chocolate Éclair",
+    "description": "Intense dark chocolate ganache and light vanilla cream filling.",
+    "price": 7,
+    "category": "eclair",
+    "image": "/img/eclair-chocolate.jpg"
+  },
+  {
+    "id": "eclair-strawberry",
+    "name": "Strawberry Éclair",
+    "description": "Fresh strawberry cream topped with a pink chocolate shell.",
+    "price": 8,
+    "category": "eclair",
+    "image": "/img/eclair-strawberry.jpg"
+  },
+  {
+    "id": "eclair-coconut",
+    "name": "Caribbean Coconut Éclair",
+    "description": "Silky coconut cream with toasted coconut flakes on top.",
+    "price": 8,
+    "category": "eclair",
+    "image": "/img/eclair-coconut.jpg"
+  },
+  {
+    "id": "eclair-caramel",
+    "name": "Salted Caramel Éclair",
+    "description": "Buttery caramel cream with a pinch of fleur de sel.",
+    "price": 8,
+    "category": "eclair",
+    "image": "/img/eclair-caramel.jpg"
+  },
+  {
+    "id": "eclair-berry",
+    "name": "Mixed Berry Éclair",
+    "description": "Vanilla cream filled with fresh raspberries, blueberries and strawberry glaze.",
+    "price": 8,
+    "category": "eclair",
+    "image": "/img/eclair-berry.jpg"
+  },
+  {
+    "id": "eclair-nut",
+    "name": "Hazelnut Praline Éclair",
+    "description": "Creamy hazelnut mousseline topped with crushed caramelized nuts.",
+    "price": 9,
+    "category": "eclair",
+    "image": "/img/eclair-nut.jpg"
+  },
+  {
+    "id": "eclair-passion",
+    "name": "Passion Fruit Éclair",
+    "description": "Tangy passion fruit curd with a delicate white chocolate shell.",
+    "price": 8,
+    "category": "eclair",
+    "image": "/img/eclair-passion.jpg"
+  },
+  {
+    "id": "eclair-lavender",
+    "name": "Lavender Honey Éclair",
+    "description": "Subtle lavender cream with a touch of lavender honey glaze.",
+    "price": 10,
+    "category": "eclair",
+    "image": "/img/eclair-lavender.jpg"
+  },
+  {
+    "id": "cake-lemon",
+    "name": "Lemon Drizzle Cake",
+    "description": "Moist lemon sponge soaked in tangy lemon syrup and glaze.",
+    "price": 6,
+    "category": "cake",
+    "image": "/img/cake-lemon.jpg"
+  },
+  {
+    "id": "cake-rum",
+    "name": "Rum Spice Cake",
+    "description": "Rich buttery cake infused with dark rum and warm spices.",
+    "price": 7,
+    "category": "cake",
+    "image": "/img/cake-rum.jpg"
+  },
+  {
+    "id": "cake-chocolate",
+    "name": "Chocolate Fudge Cake",
+    "description": "Decadent dark chocolate cake with a gooey fudge center.",
+    "price": 8,
+    "category": "cake",
+    "image": "/img/cake-chocolate.jpg"
+  },
+  {
+    "id": "cake-nut",
+    "name": "Royal Nut Layer Cake",
+    "description": "Moist sponge layers with walnut praline cream and caramelized hazelnuts.",
+    "price": 12,
+    "category": "cake",
+    "image": "/img/cake-nut.jpg"
+  },
+  {
+    "id": "cake-framboisier",
+    "name": "Framboisier",
+    "description": "Classic French raspberry cake with almond sponge and fresh raspberry mousse.",
+    "price": 13,
+    "category": "cake",
+    "image": "/img/cake-framboisier.jpg"
+  },
+  {
+    "id": "cake-coconut",
+    "name": "Coconut Cloud Cake",
+    "description": "Fluffy coconut sponge layered with coconut cream and toasted flakes.",
+    "price": 11,
+    "category": "cake",
+    "image": "/img/cake-coconut.jpg"
+  },
+  {
+    "id": "cake-chocolate-layer",
+    "name": "Chocolate Obsession",
+    "description": "Rich chocolate sponge with dark chocolate ganache and fudge layers.",
+    "price": 14,
+    "category": "cake",
+    "image": "/img/cake-chocolate-layer.jpg"
+  },
+  {
+    "id": "cake-fraisier",
+    "name": "Fraisier",
+    "description": "Traditional French strawberry cake with diplomat cream and fresh strawberries.",
+    "price": 13,
+    "category": "cake",
+    "image": "/img/cake-fraisier.jpg"
+  },
+  {
+    "id": "cake-red-velvet",
+    "name": "Red Velvet Dream",
+    "description": "Velvety cocoa sponge with cream cheese frosting and red velvet crumble.",
+    "price": 12,
+    "category": "cake",
+    "image": "/img/cake-red-velvet.jpg"
+  },
+  {
+    "id": "pastry-raspberry",
+    "name": "Raspberry Delight",
+    "description": "Buttery shortcrust base with silky raspberry cream and fresh raspberries.",
+    "price": 9,
+    "category": "pastry",
+    "image": "/img/pastry-raspberry.jpg"
+  },
+  {
+    "id": "pastry-berry",
+    "name": "Wild Berry Medley",
+    "description": "Vanilla sponge layered with mixed berry compote and light chantilly cream.",
+    "price": 9,
+    "category": "pastry",
+    "image": "/img/pastry-berry.jpg"
+  },
+  {
+    "id": "pastry-meringue-lemon",
+    "name": "Lemon Meringue Bliss",
+    "description": "Crispy meringue shell with tangy lemon curd and toasted peaks.",
+    "price": 10,
+    "category": "pastry",
+    "image": "/img/pastry-meringue-lemon.jpg"
+  },
+  {
+    "id": "pastry-blueberry",
+    "name": "Blueberry Basket",
+    "description": "Golden basket pastry filled with honey-sweetened blueberries and custard.",
+    "price": 8,
+    "category": "pastry",
+    "image": "/img/pastry-blueberry.jpg"
+  },
+  {
+    "id": "pastry-vanilla-chocolate",
+    "name": "Vanilla Chocolate Duo",
+    "description": "Layers of vanilla bean mousse and dark chocolate ganache on a crispy base.",
+    "price": 10,
+    "category": "pastry",
+    "image": "/img/pastry-vanilla-chocolate.jpg"
+  },
+  {
+    "id": "pastry-salted-caramel",
+    "name": "Salted Caramel Temptation",
+    "description": "Buttery caramel mousse with a pinch of fleur de sel on a chocolate crust.",
+    "price": 9,
+    "category": "pastry",
+    "image": "/img/pastry-salted-caramel.jpg"
+  },
+  {
+    "id": "cookie-nut",
+    "name": "Nutty Butter Cookie",
+    "description": "Buttery shortbread packed with roasted almonds, walnuts and pecans.",
+    "price": 5,
+    "category": "cookie",
+    "image": "/img/cookie-nut.jpg"
+  },
+  {
+    "id": "cookie-madeleine",
+    "name": "Classic French Madeleine",
+    "description": "Soft shell-shaped sponge cake with vanilla and a hint of lemon zest.",
+    "price": 4,
+    "category": "cookie",
+    "image": "/img/cookie-madeleine.jpg"
+  },
+  {
+    "id": "cookie-ginger",
+    "name": "Ginger Spice Cookie",
+    "description": "Warm spiced cookie with fresh ginger, cinnamon and a crackly sugar top.",
+    "price": 5,
+    "category": "cookie",
+    "image": "/img/cookie-ginger.jpg"
+  }
+]
